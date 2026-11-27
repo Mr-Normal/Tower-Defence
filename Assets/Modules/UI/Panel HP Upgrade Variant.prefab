@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2779037259053958688
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1908430832536397970, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1908430832536397970, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1908430832536397970, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1908430832536397970, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2402114451509491055, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 42e8f0df4ecf52f4bad8517aa652677e, type: 3}
+    - target: {fileID: 2402114451509491055, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 4382931452326781445}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SetAlpha
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: UnityEngine.CanvasRenderer, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_FloatArgument
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678403319838164816, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: onCheckSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3102361070225940966, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3411153932529451527, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Name
+      value: Panel HP Upgrade Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4394803117366376467, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4394803117366376467, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Interactable
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4394803117366376467, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.a
+      value: 0.41960785
+      objectReference: {fileID: 0}
+    - target: {fileID: 4458241233818014971, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4458241233818014971, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4759810640142380141, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_text
+      value: HP+
+      objectReference: {fileID: 0}
+    - target: {fileID: 4759810640142380141, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_fontSize
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 4759810640142380141, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4759810640142380141, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5040198914846595332, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044030702970531395, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044030702970531395, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044030702970531395, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044030702970531395, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5119779612498981306, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5119779612498981306, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5119779612498981306, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5119779612498981306, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6498984940271990786, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: propertyName
+      value: hp_upgrade_price
+      objectReference: {fileID: 0}
+    - target: {fileID: 8333895607240434252, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -120
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8958487452499171906, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3411153932529451527, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7074090587571914446}
+  m_SourcePrefab: {fileID: 100100000, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+--- !u!1 &704749314288960551 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3411153932529451527, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+  m_PrefabInstance: {fileID: 2779037259053958688}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7074090587571914446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 704749314288960551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b7b2f9ec68a1b04d92b8d22af12c977, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExposedPropertyFormula
+  formulaPropertyName: Price_PriceCastleHPSettings
+  valuePropertyName: hp_upgrade_price
+  valueType: 0
+  level: {fileID: 0}
+--- !u!222 &4382931452326781445 stripped
+CanvasRenderer:
+  m_CorrespondingSourceObject: {fileID: 1892166357348230181, guid: c1bac6cf5d37f624eb38bbbf225ffcaf, type: 3}
+  m_PrefabInstance: {fileID: 2779037259053958688}
+  m_PrefabAsset: {fileID: 0}
