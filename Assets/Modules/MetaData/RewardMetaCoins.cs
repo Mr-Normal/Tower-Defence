@@ -1,5 +1,3 @@
-using System.IO;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class RewardMetaCoins : MonoBehaviour

@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 5708173875803912141}
   - component: {fileID: 6354063796879200322}
   - component: {fileID: 6263405003366877733}
-  - component: {fileID: 5713873100894367076}
   - component: {fileID: 6595960676454921103}
   m_Layer: 0
   m_Name: Statistic Row
@@ -79,32 +78,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &5713873100894367076
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3282072047287960664}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
-  m_Padding:
-    m_Left: 0
-    m_Right: 0
-    m_Top: 0
-    m_Bottom: 0
-  m_ChildAlignment: 0
-  m_Spacing: 50
-  m_ChildForceExpandWidth: 1
-  m_ChildForceExpandHeight: 1
-  m_ChildControlWidth: 0
-  m_ChildControlHeight: 1
-  m_ChildScaleWidth: 1
-  m_ChildScaleHeight: 0
-  m_ReverseArrangement: 0
 --- !u!114 &6595960676454921103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -153,11 +126,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 5708173875803912141}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 770, y: -67.58667}
-  m_SizeDelta: {x: 300, y: 135.17334}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -50, y: -0}
+  m_SizeDelta: {x: -450, y: 0}
+  m_Pivot: {x: 1, y: 1}
 --- !u!222 &3393035692513050568
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -290,11 +263,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 5708173875803912141}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 275, y: -67.58667}
-  m_SizeDelta: {x: 550, y: 135.17334}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 50, y: 0}
+  m_SizeDelta: {x: 300, y: 0}
+  m_Pivot: {x: 0, y: 1}
 --- !u!222 &3155802326856541662
 CanvasRenderer:
   m_ObjectHideFlags: 0
